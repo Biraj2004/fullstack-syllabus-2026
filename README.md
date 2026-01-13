@@ -4,7 +4,7 @@ A comprehensive, interactive roadmap designed to guide you from zero to mastery 
 
 ## 🌐 Live Demo
 
-[**View the Live Project Here**](YOUR_LIVE_LINK_HERE)
+[**View the Live Project Here**](https://biraj2004.github.io/fullstack-syllabus-2026/)
 
 ## ✨ Features
 
@@ -49,3 +49,4 @@ Developed and maintained by **[Biraj2004](https://github.com/Biraj2004)**.
 
 ---
 *Happy Learning!*
+
